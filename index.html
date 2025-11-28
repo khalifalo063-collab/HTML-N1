@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio Créatif</title>
+    </head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Mon Portfolio</h1>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#a-propos">À Propos</a></li>
+                <li><a href="#travaux">Travaux</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>Bienvenue sur mon Portfolio</h2>
+            <p>Découvrez mes projets et mon parcours.</p>
+        </section>
+
+        <section id="a-propos">
+            <h2>À Propos de Moi</h2>
+            <article>
+                <p>Je suis un développeur web passionné par la création d'expériences utilisateur uniques.</p>
+                <h3>Mes Compétences Clés</h3>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript (React/Vue)</li>
+                    <li>Design Responsive</li>
+                    <li>Accessibilité Web</li>
+                </ul>
+            </article>
+
+            <aside>
+                <h3>Une Brève Introduction (Audio)</h3>
+                <audio controls>
+                    <source src="www.cabinet-avocat-cadet.fr - National Anthem of Senegal Hymne national du Sénégal (320 KBps).mp3" 
+                    
+                </audio>
+            </aside>
+        </section>
+
+        <section id="travaux">
+            <h2>Mes Projets Réalisés</h2>
+            <article>
+                <h3>Projet Principal : Site E-commerce</h3>
+                <p>Création d'une boutique en ligne complète. <a href="projets/ecommerce.html">Voir le projet</a></p>
+            </article>
+            <article>
+                <h3>Projet Secondaire : Application Météo</h3>
+                <p>Application utilisant une API externe. <a href="projets/meteo.html">Voir le projet</a></p>
+            </article>
+        </section>
+
+        <section id="cv">
+            <h2>Mon Expérience Professionnelle</h2>
+            <table>
+                <caption>Expérience et Formation</caption>
+                <thead>
+                    <tr>
+                        <th>Période</th>
+                        <th>Titre</th>
+                        <th>Entreprise/Institution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2020 - Présent</td>
+                        <td>Développeur Front-end</td>
+                        <td>Tech Solutions Inc.</td>
+                    </tr>
+                    <tr>
+                        <td>2018 - 2020</td>
+                        <td>Master en Informatique</td>
+                        <td>Université du Code</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Me Contacter</h2>
+            <form action="traitement-formulaire.php" method="POST">
+                <div>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="utilisateur_nom" required>
+                </div>
+                <div>
+                    <label for="email">E-mail :</label>
+                    <input type="email" id="email" name="utilisateur_email" required>
+                </div>
+                <div>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="utilisateur_message" rows="5" required></textarea>
+                </div>
+                <fieldset>
+                    <legend>Quel est le sujet de votre message ?</legend>
+                    <input type="radio" id="projet" name="sujet_message" value="projet">
+                    <label for="projet">Proposition de Projet</label><br>
+                    <input type="radio" id="info" name="sujet_message" value="info">
+                    <label for="info">Demande d'informations</label>
+                </fieldset>
+                <button type="submit">Envoyer le Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mon Portfolio Créatif | Tous droits réservés.</p>
+        <p>Connectons-nous : <a href="https://linkedin.com/in/monprofil" target="_blank">LinkedIn</a></p>
+    </footer>
+
+</body>
+</html>
